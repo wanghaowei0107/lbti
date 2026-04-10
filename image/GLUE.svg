@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f8fcf9" rx="18"/>
+  <g stroke="#4d6a53" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Person being hugged (right, trying to escape) -->
+    <!-- head -->
+    <circle cx="120" cy="55" r="14"/>
+    <!-- worried eyes -->
+    <circle cx="116" cy="53" r="1.5" fill="#4d6a53"/>
+    <circle cx="124" cy="53" r="1.5" fill="#4d6a53"/>
+    <!-- worried mouth -->
+    <path d="M116 61 Q120 58 124 61"/>
+    <!-- sweat drop -->
+    <path d="M133 48 Q135 52 133 55" stroke="#6c8d71" stroke-width="2"/>
+    <!-- body leaning away -->
+    <line x1="120" y1="69" x2="125" y2="115"/>
+    <!-- arm reaching out to escape -->
+    <line x1="123" y1="85" x2="155" y2="75"/>
+    <!-- hand open -->
+    <line x1="155" y1="75" x2="160" y2="70"/>
+    <line x1="155" y1="75" x2="162" y2="74"/>
+    <line x1="155" y1="75" x2="161" y2="79"/>
+    <!-- legs running -->
+    <line x1="125" y1="115" x2="140" y2="150"/>
+    <line x1="125" y1="115" x2="135" y2="155"/>
+    <line x1="140" y1="150" x2="148" y2="148"/>
+
+    <!-- Clingy person (left, hugging tightly) -->
+    <!-- head -->
+    <circle cx="85" cy="60" r="14"/>
+    <!-- happy closed eyes -->
+    <path d="M79 58 Q82 55 85 58"/>
+    <path d="M85 58 Q88 55 91 58"/>
+    <!-- big smile -->
+    <path d="M80 65 Q85 70 90 65"/>
+    <!-- body pressed against other -->
+    <line x1="85" y1="74" x2="95" y2="115"/>
+    <!-- arms wrapping around -->
+    <line x1="90" y1="88" x2="110" y2="82"/>
+    <line x1="110" y1="82" x2="130" y2="90"/>
+    <line x1="90" y1="95" x2="110" y2="100"/>
+    <line x1="110" y1="100" x2="128" y2="98"/>
+    <!-- legs -->
+    <line x1="95" y1="115" x2="85" y2="155"/>
+    <line x1="95" y1="115" x2="105" y2="155"/>
+  </g>
+</svg>

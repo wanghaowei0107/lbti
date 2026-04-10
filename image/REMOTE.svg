@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f8fcf9" rx="18"/>
+  <g stroke="#4d6a53" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- head -->
+    <circle cx="90" cy="55" r="16"/>
+    <!-- confident eyes -->
+    <circle cx="85" cy="53" r="2.5" fill="#4d6a53" stroke="none"/>
+    <circle cx="95" cy="53" r="2.5" fill="#4d6a53" stroke="none"/>
+    <!-- smirk -->
+    <path d="M86 62 Q92 66 98 62"/>
+    <!-- body standing tall -->
+    <line x1="90" y1="71" x2="90" y2="125"/>
+    <!-- arm pointing forward with remote -->
+    <line x1="90" y1="90" x2="140" y2="80"/>
+    <!-- remote control -->
+    <rect x="140" y="72" width="25" height="16" rx="3" fill="#e8f0e9"/>
+    <!-- remote buttons -->
+    <circle cx="148" cy="80" r="2" fill="#4d6a53" stroke="none"/>
+    <circle cx="155" cy="80" r="2" fill="#4d6a53" stroke="none"/>
+    <circle cx="161" cy="80" r="2" fill="#6c8d71" stroke="none"/>
+    <!-- signal waves from remote -->
+    <path d="M168 76 Q174 80 168 84" stroke="#6c8d71" stroke-width="2"/>
+    <path d="M173 72 Q182 80 173 88" stroke="#6c8d71" stroke-width="1.5"/>
+    <!-- other arm on hip (commanding) -->
+    <path d="M90 95 Q70 95 72 110"/>
+    <line x1="72" y1="110" x2="82" y2="105"/>
+    <!-- legs -->
+    <line x1="90" y1="125" x2="75" y2="165"/>
+    <line x1="90" y1="125" x2="105" y2="165"/>
+    <!-- ground -->
+    <line x1="50" y1="170" x2="150" y2="170" stroke="#6c8d71" stroke-width="2"/>
+  </g>
+</svg>

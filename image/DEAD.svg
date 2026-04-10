@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f8fcf9" rx="18"/>
+  <g stroke="#4d6a53" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- broken heart above -->
+    <path d="M90 25 Q90 15 97 15 Q104 15 104 25 Q104 15 111 15 Q118 15 118 25 Q118 37 104 45 Q90 37 90 25" stroke="#4d6a53" stroke-width="2"/>
+    <!-- crack in heart -->
+    <path d="M104 18 L101 28 L107 32 L103 42" stroke="#4d6a53" stroke-width="2"/>
+    <!-- head lying flat (rotated) -->
+    <circle cx="70" cy="100" r="16"/>
+    <!-- X eyes -->
+    <line x1="62" y1="96" x2="68" y2="102"/>
+    <line x1="68" y1="96" x2="62" y2="102"/>
+    <line x1="72" y1="96" x2="78" y2="102"/>
+    <line x1="78" y1="96" x2="72" y2="102"/>
+    <!-- flat mouth -->
+    <line x1="64" y1="108" x2="76" y2="108"/>
+    <!-- body lying flat -->
+    <line x1="86" y1="100" x2="140" y2="100"/>
+    <!-- arms flopped -->
+    <line x1="100" y1="100" x2="95" y2="120"/>
+    <line x1="115" y1="100" x2="118" y2="80"/>
+    <!-- legs -->
+    <line x1="140" y1="100" x2="155" y2="85"/>
+    <line x1="140" y1="100" x2="158" y2="105"/>
+    <!-- ground -->
+    <line x1="30" y1="125" x2="170" y2="125" stroke="#6c8d71" stroke-width="2"/>
+    <!-- soul leaving body (small wiggly lines) -->
+    <path d="M90 80 Q93 75 90 70" stroke="#6c8d71" stroke-width="1.5"/>
+    <path d="M100 78 Q103 73 100 68" stroke="#6c8d71" stroke-width="1.5"/>
+    <path d="M110 80 Q113 75 110 70" stroke="#6c8d71" stroke-width="1.5"/>
+  </g>
+</svg>

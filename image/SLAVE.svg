@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f8fcf9" rx="18"/>
+  <g stroke="#4d6a53" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- head -->
+    <circle cx="100" cy="55" r="16"/>
+    <!-- closed eyes (submissive) -->
+    <line x1="93" y1="53" x2="97" y2="53"/>
+    <line x1="103" y1="53" x2="107" y2="53"/>
+    <!-- sad mouth -->
+    <path d="M94 60 Q100 57 106 60"/>
+    <!-- body bowing forward -->
+    <line x1="100" y1="71" x2="85" y2="110"/>
+    <!-- arms reaching down with chains -->
+    <line x1="92" y1="82" x2="70" y2="115"/>
+    <line x1="92" y1="82" x2="60" y2="108"/>
+    <!-- legs -->
+    <line x1="85" y1="110" x2="70" y2="150"/>
+    <line x1="85" y1="110" x2="100" y2="150"/>
+    <!-- chain links on left wrist -->
+    <circle cx="60" cy="112" r="4" stroke="#6c8d71" stroke-width="2"/>
+    <circle cx="54" cy="118" r="4" stroke="#6c8d71" stroke-width="2"/>
+    <circle cx="48" cy="124" r="4" stroke="#6c8d71" stroke-width="2"/>
+    <!-- chain links on right wrist -->
+    <circle cx="70" cy="119" r="4" stroke="#6c8d71" stroke-width="2"/>
+    <circle cx="64" cy="125" r="4" stroke="#6c8d71" stroke-width="2"/>
+    <circle cx="58" cy="131" r="4" stroke="#6c8d71" stroke-width="2"/>
+    <!-- ground line -->
+    <line x1="40" y1="155" x2="160" y2="155" stroke="#6c8d71" stroke-width="2"/>
+  </g>
+</svg>

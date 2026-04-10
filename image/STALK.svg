@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f8fcf9" rx="18"/>
+  <g stroke="#4d6a53" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- wall/hiding object -->
+    <rect x="20" y="40" width="60" height="130" rx="4" stroke="#6c8d71" stroke-width="2" fill="#e8f0e9"/>
+    <!-- head peeking from behind wall -->
+    <circle cx="95" cy="70" r="16"/>
+    <!-- sneaky eyes (looking sideways) -->
+    <circle cx="99" cy="68" r="3" fill="#4d6a53" stroke="none"/>
+    <circle cx="107" cy="68" r="3" fill="#4d6a53" stroke="none"/>
+    <!-- slight grin -->
+    <path d="M97 77 Q102 80 108 77"/>
+    <!-- body behind wall -->
+    <line x1="95" y1="86" x2="90" y2="130"/>
+    <!-- arm holding binoculars -->
+    <line x1="92" y1="100" x2="120" y2="80"/>
+    <!-- binoculars -->
+    <circle cx="126" cy="73" r="7"/>
+    <circle cx="138" cy="73" r="7"/>
+    <line x1="126" y1="73" x2="138" y2="73" stroke-width="4"/>
+    <!-- other arm against wall -->
+    <line x1="92" y1="100" x2="80" y2="110"/>
+    <!-- legs -->
+    <line x1="90" y1="130" x2="85" y2="165"/>
+    <line x1="90" y1="130" x2="105" y2="165"/>
+    <!-- ground -->
+    <line x1="30" y1="170" x2="170" y2="170" stroke="#6c8d71" stroke-width="2"/>
+  </g>
+</svg>

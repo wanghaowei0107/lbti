@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f8fcf9" rx="18"/>
+  <g stroke="#4d6a53" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- force field / bubble -->
+    <circle cx="100" cy="100" r="65" stroke="#6c8d71" stroke-width="2.5" stroke-dasharray="8 4"/>
+    <!-- head -->
+    <circle cx="100" cy="72" r="16"/>
+    <!-- cool unbothered eyes -->
+    <line x1="93" y1="70" x2="97" y2="70" stroke-width="2.5"/>
+    <line x1="103" y1="70" x2="107" y2="70" stroke-width="2.5"/>
+    <!-- flat unbothered mouth -->
+    <line x1="95" y1="78" x2="105" y2="78"/>
+    <!-- body -->
+    <line x1="100" y1="88" x2="100" y2="130"/>
+    <!-- arms crossed -->
+    <path d="M100 105 Q82 100 78 108"/>
+    <path d="M100 105 Q118 100 122 108"/>
+    <line x1="78" y1="108" x2="100" y2="100"/>
+    <line x1="122" y1="108" x2="100" y2="100"/>
+    <!-- legs -->
+    <line x1="100" y1="130" x2="88" y2="155"/>
+    <line x1="100" y1="130" x2="112" y2="155"/>
+    <!-- hearts bouncing off the force field -->
+    <!-- top-right heart bouncing -->
+    <path d="M148 52 Q148 47 152 47 Q156 47 156 52 Q156 57 152 60 Q148 57 148 52" stroke="#6c8d71" stroke-width="2" fill="none"/>
+    <line x1="145" y1="58" x2="155" y2="48" stroke="#6c8d71" stroke-width="1.5"/>
+    <!-- left heart bouncing -->
+    <path d="M28 88 Q28 83 32 83 Q36 83 36 88 Q36 93 32 96 Q28 93 28 88" stroke="#6c8d71" stroke-width="2" fill="none"/>
+    <line x1="25" y1="94" x2="35" y2="84" stroke="#6c8d71" stroke-width="1.5"/>
+    <!-- bottom heart bouncing -->
+    <path d="M140 140 Q140 135 144 135 Q148 135 148 140 Q148 145 144 148 Q140 145 140 140" stroke="#6c8d71" stroke-width="2" fill="none"/>
+    <line x1="137" y1="146" x2="147" y2="136" stroke="#6c8d71" stroke-width="1.5"/>
+    <!-- top-left heart bouncing -->
+    <path d="M48 38 Q48 33 52 33 Q56 33 56 38 Q56 43 52 46 Q48 43 48 38" stroke="#6c8d71" stroke-width="2" fill="none"/>
+    <line x1="45" y1="44" x2="55" y2="34" stroke="#6c8d71" stroke-width="1.5"/>
+  </g>
+</svg>

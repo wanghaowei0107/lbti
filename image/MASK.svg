@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f8fcf9" rx="18"/>
+  <g stroke="#4d6a53" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- real head (behind mask, slightly visible) -->
+    <circle cx="100" cy="65" r="16" stroke="#6c8d71" stroke-dasharray="4 3"/>
+    <!-- real sad eyes peeking above mask -->
+    <circle cx="94" cy="58" r="2" fill="#6c8d71" stroke="none"/>
+    <circle cx="106" cy="58" r="2" fill="#6c8d71" stroke="none"/>
+    <!-- mask held in front (smiling mask) -->
+    <ellipse cx="100" cy="72" rx="22" ry="18" fill="#e8f0e9" stroke="#4d6a53" stroke-width="2.5"/>
+    <!-- mask happy eyes -->
+    <path d="M90 67 Q93 63 96 67" stroke-width="2.5"/>
+    <path d="M104 67 Q107 63 110 67" stroke-width="2.5"/>
+    <!-- mask big smile -->
+    <path d="M90 77 Q100 85 110 77" stroke-width="2.5"/>
+    <!-- mask blush -->
+    <circle cx="86" cy="74" r="3" fill="#d5e0d7" stroke="none"/>
+    <circle cx="114" cy="74" r="3" fill="#d5e0d7" stroke="none"/>
+    <!-- body -->
+    <line x1="100" y1="81" x2="100" y2="130"/>
+    <!-- arms holding mask up -->
+    <line x1="100" y1="100" x2="78" y2="80"/>
+    <line x1="100" y1="100" x2="122" y2="80"/>
+    <!-- mask stick/handle -->
+    <line x1="78" y1="80" x2="82" y2="72"/>
+    <line x1="122" y1="80" x2="118" y2="72"/>
+    <!-- legs -->
+    <line x1="100" y1="130" x2="85" y2="165"/>
+    <line x1="100" y1="130" x2="115" y2="165"/>
+    <!-- ground -->
+    <line x1="55" y1="170" x2="145" y2="170" stroke="#6c8d71" stroke-width="2"/>
+  </g>
+</svg>

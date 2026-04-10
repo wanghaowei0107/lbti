@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" fill="#f8fcf9" rx="18"/>
+  <!-- halo -->
+  <ellipse cx="100" cy="32" rx="20" ry="6" stroke="#6c8d71" stroke-width="2" fill="none" opacity="0.6"/>
+  <!-- glow around halo -->
+  <ellipse cx="100" cy="32" rx="24" ry="8" stroke="#6c8d71" stroke-width="1" fill="none" opacity="0.25"/>
+  <g stroke="#4d6a53" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- head -->
+    <circle cx="100" cy="52" r="16"/>
+    <!-- gentle closed eyes (happy) -->
+    <path d="M90 50 Q93 47 96 50"/>
+    <path d="M104 50 Q107 47 110 50"/>
+    <!-- warm smile -->
+    <path d="M92 58 Q100 65 108 58"/>
+    <!-- body -->
+    <line x1="100" y1="68" x2="100" y2="120"/>
+    <!-- arms open wide, welcoming -->
+    <line x1="100" y1="85" x2="55" y2="70"/>
+    <line x1="100" y1="85" x2="145" y2="70"/>
+    <!-- open palms -->
+    <line x1="55" y1="70" x2="50" y2="65"/>
+    <line x1="55" y1="70" x2="48" y2="70"/>
+    <line x1="55" y1="70" x2="50" y2="75"/>
+    <line x1="145" y1="70" x2="150" y2="65"/>
+    <line x1="145" y1="70" x2="152" y2="70"/>
+    <line x1="145" y1="70" x2="150" y2="75"/>
+    <!-- legs -->
+    <line x1="100" y1="120" x2="82" y2="165"/>
+    <line x1="100" y1="120" x2="118" y2="165"/>
+    <line x1="82" y1="165" x2="74" y2="165"/>
+    <line x1="118" y1="165" x2="126" y2="165"/>
+  </g>
+  <!-- gentle light rays -->
+  <g stroke="#6c8d71" stroke-width="1" stroke-linecap="round" opacity="0.2">
+    <line x1="100" y1="10" x2="100" y2="20"/>
+    <line x1="75" y1="15" x2="80" y2="24"/>
+    <line x1="125" y1="15" x2="120" y2="24"/>
+    <line x1="60" y1="28" x2="68" y2="32"/>
+    <line x1="140" y1="28" x2="132" y2="32"/>
+  </g>
+</svg>
